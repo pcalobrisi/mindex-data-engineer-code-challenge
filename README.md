@@ -38,7 +38,8 @@ python -m pip install -r requirements.txt
     ├── loader.py            # star-schema build
     ├── analytics.py         # official SQL analytics
     ├── analytics_verify.py  # pandas cross-checks
-    └── test_pipeline.py     # pytest coverage
+└── tests/
+	└── test_pipeline.py     # pytest coverage
 ```
 
 ### How to run
